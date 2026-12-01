@@ -1,0 +1,20 @@
+[project]
+name = "piper-workspace"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "libusb1==3.4.0 ; sys_platform == 'win32'",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "pyagxarm",
+    "pygame-ce>=2.5.8 ; sys_platform == 'win32'",
+    "python-can>=4",
+    "python-can-agx-cando; sys_platform == 'win32'",
+    "python-fcl==0.7.0.11",
+    "scipy>=1.18.1",
+    "trimesh>=5.2.2",
+]
+
+[tool.uv.sources]
+pyagxarm = { git = "https://github.com/agilexrobotics/pyAgxArm.git" }
+python-can-agx-cando = { path = "drivers/python-can-agx-cando" }

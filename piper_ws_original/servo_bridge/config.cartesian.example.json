@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "hardware_output": false,
+  "can_interface": "can0",
+  "publish_period_s": 0.02,
+  "feedback_max_age_s": 0.15,
+  "command_max_age_s": 0.15,
+  "maximum_tracking_error_deg": 4.0,
+  "maximum_joint_step_deg": 4.0,
+  "maximum_joint_velocity_rad_s": 0.9,
+  "maximum_joint_acceleration_rad_s2": 3.0,
+  "execution_velocity_time_constant_s": 0.03,
+  "linear_speed_m_s": 0.10,
+  "angular_speed_rad_s": 0.40,
+  "fine_speed_scale": 0.35,
+  "linear_acceleration_m_s2": 1.2,
+  "angular_acceleration_rad_s2": 3.0,
+  "orientation_hold_gain_s_inv": 1.0,
+  "orientation_hold_deadband_rad": 0.015,
+  "orientation_correction_max_rad_s": 0.01,
+  "orientation_reference_max_lead_rad": 0.05,
+  "joint_limits_deg": [
+    [
+      -150,
+      150
+    ],
+    [
+      0,
+      180
+    ],
+    [
+      -170,
+      0
+    ],
+    [
+      -100,
+      100
+    ],
+    [
+      -70,
+      70
+    ],
+    [
+      -120,
+      120
+    ]
+  ],
+  "model": {
+    "planning_frame": "base_link",
+    "control_frame": "link6",
+    "control_point": "flange, not calibrated gripper fingertip or wrist camera",
+    "tcp_calibrated": false
+  },
+  "sim_initial_joints_deg": [
+    -5.6,
+    90.2,
+    -35.5,
+    -17.4,
+    51.2,
+    -25.5
+  ],
+  "sim_gripper_width_m": 0.04,
+  "sim_time_constant_s": 0.08,
+  "sim_table_top_z_m": -0.05,
+  "note": "XYZ v2: bounded position-priority differential IK to JointJog; Servo collision and worker guards retained. Startup uses the existing validated pose. Position mode permits bounded tool orientation change; hold mode is selectable.",
+  "gripper_limits_m": [
+    0.0,
+    0.07
+  ],
+  "gripper_effort": 500,
+  "gripper_speed_m_s": 0.1,
+  "joint_speed_deg_s": 30.0,
+  "joint_fine_speed_deg_s": 12.0,
+  "joint_acceleration_deg_s2": 100.0,
+  "cartesian_orientation_mode": "position",
+  "cartesian_orientation_drift_rad": 0.2617993878,
+  "cartesian_hold_drift_rad": 0.034906585,
+  "cartesian_joint_margin_rad": 0.1,
+  "cartesian_lookahead_s": 0.2,
+  "cartesian_damping": 0.025,
+  "cartesian_orientation_weight": 0.15
+}

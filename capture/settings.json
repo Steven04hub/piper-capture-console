@@ -1,0 +1,81 @@
+{
+  "robot": {
+    "joint_limits_deg": [
+      [
+        -150,
+        150
+      ],
+      [
+        0,
+        180
+      ],
+      [
+        -170,
+        0
+      ],
+      [
+        -100,
+        100
+      ],
+      [
+        -70,
+        70
+      ],
+      [
+        -120,
+        120
+      ]
+    ],
+    "joint_unit": "degree",
+    "gripper_unit": "meter_full_opening",
+    "control_hz": 20,
+    "feedback_max_age_ms": 300,
+    "state_action_order": [
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6",
+      "gripper_width"
+    ]
+  },
+  "cameras": {
+    "front": {
+      "device": "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._Dabai_DC1-video-index0",
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "max_age_ms": 200,
+      "fourcc": "MJPG",
+      "connect_timeout_s": 15,
+      "connect_retries": 3,
+      "buffer_size": 4,
+      "label": "Dabai DC1（随臂主视角）",
+      "image_format": "jpeg",
+      "jpeg_quality": 90,
+      "jpeg_subsampling": 0,
+      "windows_device": "Dabai DC1"
+    },
+    "astra": {
+      "device": "/dev/v4l/by-id/usb-Astra_Pro_HD_Camera_Astra_Pro_HD_Camera-video-index0",
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "max_age_ms": 200,
+      "fourcc": "MJPG",
+      "connect_timeout_s": 15,
+      "connect_retries": 3,
+      "buffer_size": 4,
+      "label": "Astra Pro（辅助第三视角）",
+      "image_format": "jpeg",
+      "jpeg_quality": 80,
+      "jpeg_subsampling": 2,
+      "windows_device": "Astra Pro HD Camera"
+    }
+  },
+  "collection": {
+    "max_sync_skew_ms": 100,
+    "max_period_error_ratio": 0.5
+  }
+}

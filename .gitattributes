@@ -1,0 +1,7 @@
+# Preserve the baseline's exact bytes, including model checksums and mixed
+# Windows/Linux source line endings. Git still detects text for normal diffs.
+* -text
+
+*.dll binary
+*.STL binary
+*.stl binary

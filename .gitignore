@@ -1,0 +1,36 @@
+# Recordings, exported datasets, videos and reports
+/data/
+/reports/
+
+# Python environments, bytecode and generated packages
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Runtime logs and temporary files
+*.log
+*.log.*
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Camera test images; calibration JSON and scripts are tracked
+/camera_check/*.jpg
+/camera_check/*.jpeg
+/camera_check/*.png
+
+# Local credentials
+.env
+.env.*
+!.env.example
+!.env.template

@@ -1,0 +1,153 @@
+{
+  "unit": "pixel",
+  "intrinsic_order": [
+    "fx",
+    "fy",
+    "cx",
+    "cy"
+  ],
+  "camera_matrix_convention": "[[fx,0,cx],[0,fy,cy],[0,0,1]]",
+  "rgb_backend": "Linux V4L2 MJPEG (ffmpeg)",
+  "depth_backend": "Orbbec OpenNI2",
+  "depth_image_format": "16-bit grayscale PNG; pixel values in millimeters",
+  "cameras": [
+    {
+      "device_type": "Orbbec Astra Pro",
+      "serial": "<astra-pro-serial>",
+      "usb_vid": "2bc5",
+      "depth_usb_pid": "0403",
+      "rgb_usb_pid": "0501",
+      "factory_query": "OBEXTENSION_ID_CAM_PARAMS",
+      "calibration_status": "OpenNI OBEXTENSION_ID_CAM_PARAMS returned NaN for both streams before and during streaming. RGB calibration is unavailable.",
+      "rgb": {
+        "resolution": [
+          640,
+          480
+        ],
+        "tested_fps_setting": 30,
+        "sample_file": "astra_pro_hd_rgb_640x480.jpg",
+        "factory_intrinsics": null
+      },
+      "depth": {
+        "resolution": [
+          640,
+          480
+        ],
+        "tested_fps_setting": 30,
+        "sample_file": "astra_pro_hd_depth_mm_640x480.png",
+        "valid_pixels_in_sample": 256244,
+        "factory_intrinsics": null,
+        "sdk_equivalent_intrinsics": {
+          "fx": 570.3420729622908,
+          "fy": 570.3423211390347,
+          "cx": 319.99995126471543,
+          "cy": 240.00004177311925,
+          "K": [
+            [
+              570.3420729622908,
+              0.0,
+              319.99995126471543
+            ],
+            [
+              0.0,
+              570.3423211390347,
+              240.00004177311925
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "equivalent_source": "Pinhole mapping derived from OpenNI DepthToWorld with stream mirroring disabled. Not a per-unit factory or target-based calibration."
+      }
+    },
+    {
+      "device_type": "Orbbec Astra DaBai DC1",
+      "serial": "<dabai-dc1-serial>",
+      "usb_vid": "2bc5",
+      "depth_usb_pid": "0657",
+      "rgb_usb_pid": "0557",
+      "factory_query": "OBEXTENSION_ID_CAM_PARAMS",
+      "calibration_status": "Valid OBCameraParams before and during depth streaming. Lens coefficients are preserved in original device order. Per-unit reprojection error was not measured.",
+      "rgb": {
+        "resolution": [
+          640,
+          480
+        ],
+        "tested_fps_setting": 30,
+        "sample_file": "dabai_dc1_rgb_640x480.jpg",
+        "factory_intrinsics": {
+          "fx": 486.8092956542969,
+          "fy": 486.8092956542969,
+          "cx": 321.1953430175781,
+          "cy": 219.44046020507812,
+          "K": [
+            [
+              486.8092956542969,
+              0.0,
+              321.1953430175781
+            ],
+            [
+              0.0,
+              486.8092956542969,
+              219.44046020507812
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "orbbec_r_k_native_order": [
+          0.0754261314868927,
+          -0.09900178760290146,
+          0.0008233615662902594,
+          -0.0007770609227009118,
+          0.0
+        ]
+      },
+      "depth": {
+        "resolution": [
+          640,
+          400
+        ],
+        "tested_fps_setting": 30,
+        "sample_file": "dabai_dc1_depth_mm_640x400.png",
+        "valid_pixels_in_sample": 206228,
+        "factory_intrinsics": {
+          "fx": 476.0611572265625,
+          "fy": 476.0611572265625,
+          "cx": 324.9924621582031,
+          "cy": 200.35552978515625,
+          "K": [
+            [
+              476.0611572265625,
+              0.0,
+              324.9924621582031
+            ],
+            [
+              0.0,
+              476.0611572265625,
+              200.35552978515625
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "orbbec_l_k_native_order": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}

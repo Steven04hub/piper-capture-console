@@ -1,0 +1,69 @@
+{
+  "publish_period_s": 0.02,
+  "feedback_max_age_s": 0.15,
+  "command_max_age_s": 0.15,
+  "maximum_tracking_error_deg": 4.0,
+  "maximum_joint_step_deg": 4.0,
+  "maximum_joint_velocity_rad_s": 0.9,
+  "maximum_joint_acceleration_rad_s2": 3.0,
+  "execution_velocity_time_constant_s": 0.05,
+  "linear_speed_m_s": 0.06,
+  "cartesian_controller_speed_percent": 70,
+  "cartesian_descent_lead_m": 0.001,
+  "cartesian_descent_horizon_s": 0.10,
+  "angular_speed_rad_s": 0.3,
+  "fine_speed_scale": 0.5,
+  "linear_acceleration_m_s2": 0.8,
+  "angular_acceleration_rad_s2": 3.0,
+  "orientation_hold_gain_s_inv": 1.0,
+  "orientation_hold_deadband_rad": 0.015,
+  "joint_speed_deg_s": 30.0,
+  "joint_fine_speed_deg_s": 12.0,
+  "joint_acceleration_deg_s2": 100.0,
+  "cartesian_orientation_mode": "position",
+  "cartesian_orientation_drift_rad": 0.2617993878,
+  "cartesian_hold_drift_rad": 0.034906585,
+  "cartesian_joint_margin_rad": 0.1,
+  "cartesian_lookahead_s": 0.2,
+  "cartesian_damping": 0.025,
+  "cartesian_orientation_weight": 0.15,
+  "gripper_speed_m_s": 0.1,
+  "joint_mapping": {
+    "input_directions": {
+      "left_x": -1,
+      "left_y": -1,
+      "right_x": -1,
+      "right_y": -1,
+      "hat_x": -1,
+      "hat_y": -1
+    }
+  },
+  "cartesian_mapping": {
+    "input_directions": {
+      "left_x": 1,
+      "left_y": 1,
+      "right_x": 1,
+      "right_y": 1,
+      "hat_x": 1,
+      "hat_y": 1
+    },
+    "invert_y": true,
+    "invert_pitch": true
+  },
+  "prepare_joints_deg": [
+    2.681,
+    80.357,
+    -64.467,
+    -3.659,
+    62.954,
+    2.46
+  ],
+  "joint_prepare_deg": [
+    -5.6,
+    90.2,
+    -35.5,
+    -17.4,
+    51.2,
+    -25.5
+  ]
+}

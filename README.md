@@ -46,18 +46,23 @@ uv run --frozen python -X utf8 piper_gui.py --replay
 
 ## 源码与文件
 
-- piper_controls.py 管理单一 CAN 连接、指令执行和停止处理。
-- capture/ 保存采集、遥操作、Servo 适配、轨迹优化、回放与导出实现。
-- tests/ 保存回归测试。运行 `uv run --frozen python -X utf8 -m unittest discover -s tests -q`。
-- drivers/ 保存本地 CAN 插件源码及运行所需 DLL、OpenNI2 运行库。
-- piper_ws_original/ 保存移植使用的原工程模块，来源见 [ORIGIN.md](piper_ws_original/ORIGIN.md)。
+- `piper_controls.py` 管理单一 CAN 连接、指令执行和停止处理。
+- `check_piper.py` 快速读取并打印当前 CAN 通道状态帧与六轴关节角，用于上线前连通性自检。
+- `capture/` 保存采集、遥操作、轨迹优化、回放与导出实现。
+- `tests/` 保存离线回归测试。
+- `drivers/` 保存本地 CAN 插件源码及运行所需 DLL、OpenNI2 运行库。
+- `piper_ws_original/` 保存移植使用的原工程模块，来源见 [ORIGIN.md](piper_ws_original/ORIGIN.md)。
 - `camera_check/camera_intrinsics.json` 保存相机标定参考信息（序列号已脱敏）。
 - `data/` 保存录制、视频和回放方案，独立于 Git 管理。
 
 ## 版本与安全说明
 
-机器人 URDF、碰撞网格、依赖锁文件及本地 CAN 驱动随仓库提供。运行单元测试：
+机器人 URDF、碰撞网格、依赖锁文件及本地 CAN 驱动随仓库提供。常用离线/连通性检查：
 
 ```powershell
+# 1. 运行离线单元测试
 uv run --frozen python -X utf8 -m unittest discover -s tests -v
+
+# 2. 连通性自检（只读 CAN 反馈，不驱动机械臂）
+uv run --frozen python -X utf8 check_piper.py
 ```
